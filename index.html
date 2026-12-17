@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="zh-CN">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="color-scheme" content="light dark" />
+		<meta name="referrer" content="no-referrer" />
+		<link rel="icon" href="assets/stoneflow.png" />
+		<title>StoneFlow · 桌面版下载</title>
+		<style>
+			* {
+				box-sizing: border-box;
+			}
+			body {
+				margin: 0;
+				--bg: #fcfcff;
+				--paper: #fff;
+				--text: #1f202c;
+				--desc: #5c6074;
+				--line: #e3e4ed;
+				--accent: #565dc4;
+				--ring: #858bde;
+				--button: #5b60c3;
+				--glow: #e4e8ff;
+				--tint: #f5f5fb;
+				--wave: #6c74d5;
+				background: var(--bg);
+				color: var(--text);
+				font-family:
+					-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+				-webkit-font-smoothing: antialiased;
+			}
+			@media (prefers-color-scheme: dark) {
+				body {
+					--bg: #14151b;
+					--paper: #1e1f27;
+					--text: #f4f5ff;
+					--desc: #b4b5c9;
+					--line: #353744;
+					--accent: #b2b7ff;
+					--button: #555cbe;
+					--glow: #282c5b;
+					--tint: #222432;
+					--wave: #afb2ff;
+					color-scheme: dark;
+				}
+			}
+			nav,
+			section,
+			footer {
+				position: relative;
+				width: min(90%, 1110px);
+				margin: auto;
+			}
+			nav,
+			.brand,
+			.links,
+			a,
+			.actions,
+			.platform,
+			.item,
+			footer,
+			.footlinks {
+				display: flex;
+				align-items: center;
+			}
+			a {
+				cursor: pointer;
+				color: inherit;
+				text-decoration: none;
+				gap: 6px;
+				transition:
+					background 0.16s,
+					color 0.16s,
+					transform 0.16s;
+			}
+			.btn:active {
+				transform: scale(0.98);
+			}
+			a:hover {
+				color: var(--accent);
+			}
+			:focus-visible {
+				outline: 3px solid var(--ring);
+				outline-offset: 4px;
+			}
+			nav {
+				justify-content: space-between;
+				height: 80px;
+				z-index: 2;
+			}
+			.brand {
+				font-size: 21px;
+				letter-spacing: -0.85px;
+				font-weight: 670;
+				gap: 10px;
+			}
+			.brand img {
+				width: 32px;
+				height: 32px;
+				border-radius: 23%;
+				box-shadow:
+					0 0 0 1px #0000000c,
+					0 1px 3px #16163f1a;
+			}
+			.links {
+				gap: 30px;
+				font-size: 14px;
+				color: var(--desc);
+				font-weight: 500;
+			}
+			.links a {
+				gap: 3px;
+			}
+			.landscape {
+				position: absolute;
+				top: 0;
+				left: 0;
+				width: 100%;
+				height: 980px;
+				overflow: hidden;
+				z-index: -1;
+				background: radial-gradient(ellipse 85% 52% at 50% 53%, var(--glow) 0%, transparent 85%);
+			}
+			.landscape svg {
+				position: absolute;
+				top: 100px;
+				left: 50%;
+				transform: translateX(-50%);
+				width: max(100%, 1140px);
+				height: 680px;
+				stroke: var(--wave);
+				stroke-width: 1.1;
+				fill: none;
+				mask-image:
+					radial-gradient(ellipse 34% 14% at 50% 42%, transparent 18%, #000 100%),
+					linear-gradient(#000 50%, transparent 95%);
+				mask-composite: intersect;
+			}
+			.intro {
+				text-align: center;
+				padding: 65px 0 0;
+			}
+			h1 {
+				font-size: clamp(42px, 4.6vw, 68px);
+				font-weight: 690;
+				letter-spacing: -0.055em;
+				line-height: 1.24;
+				word-break: keep-all;
+				margin: 0;
+			}
+			h1 em {
+				font-style: normal;
+				color: var(--accent);
+				margin-right: -0.06em;
+			}
+			p {
+				margin: 0;
+			}
+			p.lead {
+				font-size: 18px;
+				letter-spacing: 0.012em;
+				color: var(--desc);
+				line-height: 1.7;
+				margin: 18px auto 0;
+			}
+			.actions {
+				gap: 14px;
+				justify-content: center;
+				margin: 31px auto 0;
+			}
+			.btn {
+				border-radius: 60px;
+				justify-content: center;
+				font-size: 16px;
+				letter-spacing: 0.01em;
+				padding: 0 24px;
+				height: 50px;
+				font-weight: 540;
+				gap: 8px;
+			}
+			.prime {
+				background: var(--button);
+				color: white;
+				box-shadow:
+					inset 0 1px 0 #ffffff29,
+					0 2px 3px #191e6921,
+					0 5px 17px #40459016;
+			}
+			.prime:hover {
+				color: white;
+				background: #5057b5;
+			}
+			.secondary {
+				border: 1px solid var(--line);
+				background: var(--paper);
+				box-shadow: 0 2px 4px #27296008;
+			}
+			.secondary:hover {
+				background: var(--tint);
+			}
+			.meta {
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				gap: 8px;
+				font-size: 13px;
+				margin-top: 16px;
+				color: var(--desc);
+				line-height: 20px;
+			}
+			.meta a {
+				gap: 3px;
+				color: var(--accent);
+				font-weight: 500;
+			}
+			.meta small {
+				font: inherit;
+				opacity: 0.58;
+			}
+			figure {
+				margin: 54px auto 0;
+				width: min(100%, 1000px);
+				overflow: hidden;
+				border-radius: 18px;
+				background: var(--paper);
+				box-shadow:
+					0 0 0 1px #25264821,
+					0 1px 4px #2927641a,
+					0 15px 40px -12px #28296227,
+					0 40px 115px -50px #4855b345;
+			}
+			figure img {
+				display: block;
+				width: 100%;
+			}
+			@media (prefers-color-scheme: dark) {
+				figure {
+					box-shadow:
+						0 0 0 1px #ffffff32,
+						0 10px 60px #0003;
+				}
+			}
+			section.downloads {
+				margin: 82px auto 64px;
+				width: min(90%, 832px);
+			}
+			h2 {
+				font-size: 27px;
+				letter-spacing: -0.04em;
+				font-weight: 640;
+				margin: 0 0 18px;
+			}
+			.item {
+				min-height: 95px;
+				border-top: 1px solid var(--line);
+				justify-content: space-between;
+				gap: 16px;
+			}
+			.platform {
+				gap: 20px;
+			}
+			.platform > svg {
+				width: 33px;
+				height: 33px;
+			}
+			.item h3 small {
+				font-size: 13px;
+				letter-spacing: 0;
+				color: var(--desc);
+				font-weight: 450;
+				margin-left: 7px;
+			}
+			.item h3 {
+				font-size: 18px;
+				line-height: 1.35;
+				margin: 0;
+				font-weight: 590;
+				letter-spacing: -0.02em;
+			}
+			.item p {
+				font-size: 14px;
+				color: var(--desc);
+				margin-top: 5px;
+				line-height: 1.45;
+			}
+			.item .btn {
+				height: 38px;
+				padding: 0 16px;
+				font-size: 14px;
+				color: var(--accent);
+				white-space: nowrap;
+			}
+			.unsupported {
+				font-size: 14px;
+				color: var(--desc);
+				margin-right: 13px;
+				white-space: nowrap;
+			}
+			details {
+				border-top: 1px solid var(--line);
+				font-size: 15px;
+				color: var(--desc);
+				line-height: 1.8;
+				padding: 17px 0;
+			}
+			summary {
+				color: var(--text);
+				font-weight: 520;
+				cursor: pointer;
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				list-style: none;
+			}
+			summary::-webkit-details-marker {
+				display: none;
+			}
+			summary svg {
+				margin-right: 12px;
+			}
+			details[open] svg {
+				transform: rotate(180deg);
+			}
+			details p {
+				margin: 14px 28px 5px 0;
+			}
+			footer {
+				justify-content: space-between;
+				gap: 16px;
+				padding: 25px 0 36px;
+				border-top: 1px solid var(--line);
+				font-size: 13px;
+				color: var(--desc);
+			}
+			.footlinks {
+				gap: 24px;
+			}
+			.pending {
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				color: var(--accent);
+				font-weight: 550;
+				gap: 10px;
+				min-height: 50px;
+			}
+			.note {
+				margin: 13px auto 0;
+				color: var(--desc);
+				font-size: 14px;
+				line-height: 1.7;
+				text-wrap: pretty;
+				max-width: 42em;
+			}
+			.downloads .note {
+				margin: 0 0 16px;
+			}
+			.item h3 small {
+				display: inline-block;
+			}
+			.item p a {
+				display: inline-flex;
+				color: var(--accent);
+				margin-left: 8px;
+			}
+			.item p a:hover,
+			.footlinks a:hover {
+				text-decoration: underline;
+			}
+			.item > svg,
+			.platform > svg,
+			.pending svg {
+				flex-shrink: 0;
+			}
+			.item .btn,
+			summary,
+			.links a,
+			.footlinks a {
+				min-height: 32px;
+			}
+			@media (max-width: 720px) {
+				nav {
+					height: 64px;
+				}
+				.links {
+					gap: 14px;
+					font-size: 13px;
+				}
+				.brand {
+					font-size: 18px;
+					gap: 7px;
+				}
+				.brand img {
+					width: 26px;
+					height: 26px;
+				}
+				.intro {
+					padding-top: 32px;
+				}
+				h1 {
+					font-size: clamp(36px, 9.9vw, 50px);
+				}
+				h1 em {
+					display: block;
+				}
+				p.lead {
+					max-width: 22em;
+					font-size: 15px;
+					line-height: 1.72;
+					margin-top: 16px;
+				}
+				p.lead span {
+					display: inline-block;
+				}
+				.landscape {
+					height: 700px;
+				}
+				.landscape svg {
+					top: 184px;
+					height: 435px;
+					width: 840px;
+				}
+				.actions {
+					margin-top: 24px;
+				}
+				.btn {
+					font-size: 15px;
+					height: 44px;
+					padding: 0 19px;
+					gap: 6px;
+				}
+				.meta {
+					font-size: 12px;
+					gap: 5px;
+					flex-wrap: wrap;
+				}
+				.note {
+					font-size: 13px;
+				}
+				figure {
+					margin-top: 34px;
+					border-radius: 9px;
+				}
+				section.downloads {
+					margin: 48px auto;
+				}
+				h2 {
+					font-size: 23px;
+					margin-bottom: 16px;
+				}
+				.item {
+					min-height: 84px;
+					gap: 8px;
+					padding: 12px 0;
+				}
+				.platform {
+					gap: 12px;
+				}
+				.item h3 {
+					font-size: 16px;
+				}
+				.platform > svg {
+					width: 23px;
+					height: 23px;
+				}
+				.item p {
+					font-size: 12px;
+				}
+				.item .btn {
+					height: 36px;
+					font-size: 13px;
+					padding: 0 12px;
+				}
+				.unsupported {
+					margin-right: 4px;
+					font-size: 13px;
+				}
+				.footlinks {
+					gap: 18px;
+					flex-wrap: wrap;
+					justify-content: center;
+				}
+				footer {
+					flex-direction: column-reverse;
+					font-size: 12px;
+				}
+			}
+			@media (max-width: 520px) {
+				.links a:first-child {
+					display: none;
+				}
+				.item p a {
+					display: flex;
+					margin: 4px 0 0;
+				}
+				.item .btn svg {
+					display: none;
+				}
+				.item h3 small {
+					font-size: 12px;
+					margin-left: 4px;
+				}
+			}
+			@media (max-width: 365px) {
+				.platform > svg {
+					display: none;
+				}
+				.links {
+					gap: 10px;
+				}
+				.footlinks {
+					gap: 12px;
+				}
+			}
+			@media (prefers-reduced-motion: reduce) {
+				a {
+					transition: none;
+				}
+			}
+			@media (forced-colors: active) {
+				.btn {
+					border: 1px solid ButtonText;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<svg width="0" height="0" aria-hidden="true" style="position: absolute">
+			<defs>
+				<symbol id="apple" viewBox="0 0 24 24">
+					<path
+						fill="currentColor"
+						stroke="none"
+						d="M17.24 1.2c.13 1.33-.45 2.56-1.21 3.49-.8.94-2.12 1.67-3.4 1.56-.14-1.28.47-2.6 1.19-3.43.85-.99 2.25-1.7 3.42-1.62ZM21.4 17.4c-.38.86-.58 1.24-1.07 2-1.04 1.6-2.5 3.59-4.33 3.6-1.62.01-2.04-1.05-4.24-1.04-2.19.01-2.66 1.05-4.29 1.04-1.83-.01-3.2-1.81-4.24-3.41C.29 15.1-.02 9.82 2.2 7.18c1.57-1.88 4.04-2.6 6.34-1.88 1.2.36 2.18 1.03 3.25 1.03 1.02 0 2.17-.69 3.57-1.03 2.18-.52 4.28.07 5.94 1.98-4.68 2.64-3.92 8.1.1 10.12Z"
+						transform="translate(2 0) scale(.92 .98)"
+					/>
+				</symbol>
+				<symbol id="win" viewBox="0 0 24 24">
+					<path
+						fill="currentColor"
+						stroke="none"
+						d="M2 2h9.2v9.2H2zm10.8 0H22v9.2h-9.2zM2 12.8h9.2V22H2zm10.8 0H22V22h-9.2z"
+					/>
+				</symbol>
+				<symbol id="clock" viewBox="0 0 24 24">
+					<circle cx="12" cy="12" r="9" />
+					<path d="M12 6v6h4" />
+				</symbol>
+				<symbol id="download" viewBox="0 0 24 24">
+					<path d="M12 2v13M7 10l5 5 5-5M4 15v5h16v-5" />
+				</symbol>
+				<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></symbol>
+				<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+			</defs>
+		</svg>
+		<div class="landscape" aria-hidden="true">
+			<svg viewBox="0 0 1440 720" preserveAspectRatio="none"><path d="M-45 195 C110 198.0 150 412 399 365 S700 492 969 358 S1210 245 1485 127" opacity="0.210"/><path d="M-45 200.5 C110 202.1 150 413.5 399 370 S700 495 969 362 S1210 253 1485 132" opacity="0.206"/><path d="M-45 206 C110 206.2 150 415 399 375 S700 498 969 366 S1210 261 1485 137" opacity="0.201"/><path d="M-45 211.5 C110 210.3 150 416.5 399 380 S700 501 969 370 S1210 269 1485 142" opacity="0.197"/><path d="M-45 217 C110 214.4 150 418 399 385 S700 504 969 374 S1210 277 1485 147" opacity="0.192"/><path d="M-45 222.5 C110 218.5 150 419.5 399 390 S700 507 969 378 S1210 285 1485 152" opacity="0.188"/><path d="M-45 228 C110 222.6 150 421 399 395 S700 510 969 382 S1210 293 1485 157" opacity="0.184"/><path d="M-45 233.5 C110 226.7 150 422.5 399 400 S700 513 969 386 S1210 301 1485 162" opacity="0.179"/><path d="M-45 239 C110 230.8 150 424 399 405 S700 516 969 390 S1210 309 1485 167" opacity="0.175"/><path d="M-45 244.5 C110 234.9 150 425.5 399 410 S700 519 969 394 S1210 317 1485 172" opacity="0.170"/><path d="M-45 250 C110 239.0 150 427 399 415 S700 522 969 398 S1210 325 1485 177" opacity="0.166"/><path d="M-45 255.5 C110 243.1 150 428.5 399 420 S700 525 969 402 S1210 333 1485 182" opacity="0.161"/><path d="M-45 261 C110 247.2 150 430 399 425 S700 528 969 406 S1210 341 1485 187" opacity="0.157"/><path d="M-45 266.5 C110 251.3 150 431.5 399 430 S700 531 969 410 S1210 349 1485 192" opacity="0.153"/><path d="M-45 272 C110 255.4 150 433 399 435 S700 534 969 414 S1210 357 1485 197" opacity="0.148"/><path d="M-45 277.5 C110 259.5 150 434.5 399 440 S700 537 969 418 S1210 365 1485 202" opacity="0.144"/><path d="M-45 283 C110 263.6 150 436 399 445 S700 540 969 422 S1210 373 1485 207" opacity="0.139"/><path d="M-45 288.5 C110 267.7 150 437.5 399 450 S700 543 969 426 S1210 381 1485 212" opacity="0.135"/><path d="M-45 294 C110 271.8 150 439 399 455 S700 546 969 430 S1210 389 1485 217" opacity="0.131"/><path d="M-45 299.5 C110 275.9 150 440.5 399 460 S700 549 969 434 S1210 397 1485 222" opacity="0.126"/><path d="M-45 305 C110 280.0 150 442 399 465 S700 552 969 438 S1210 405 1485 227" opacity="0.122"/><path d="M-45 310.5 C110 284.1 150 443.5 399 470 S700 555 969 442 S1210 413 1485 232" opacity="0.117"/><path d="M-45 316 C110 288.2 150 445 399 475 S700 558 969 446 S1210 421 1485 237" opacity="0.113"/><path d="M-45 321.5 C110 292.3 150 446.5 399 480 S700 561 969 450 S1210 429 1485 242" opacity="0.109"/><path d="M-45 327 C110 296.4 150 448 399 485 S700 564 969 454 S1210 437 1485 247" opacity="0.104"/><path d="M-45 332.5 C110 300.5 150 449.5 399 490 S700 567 969 458 S1210 445 1485 252" opacity="0.100"/><path d="M-45 338 C110 304.6 150 451 399 495 S700 570 969 462 S1210 453 1485 257" opacity="0.095"/><path d="M-45 343.5 C110 308.7 150 452.5 399 500 S700 573 969 466 S1210 461 1485 262" opacity="0.091"/><path d="M-45 349 C110 312.8 150 454 399 505 S700 576 969 470 S1210 469 1485 267" opacity="0.086"/><path d="M-45 354.5 C110 316.9 150 455.5 399 510 S700 579 969 474 S1210 477 1485 272" opacity="0.082"/><path d="M-45 360 C110 321.0 150 457 399 515 S700 582 969 478 S1210 485 1485 277" opacity="0.078"/><path d="M-45 365.5 C110 325.1 150 458.5 399 520 S700 585 969 482 S1210 493 1485 282" opacity="0.073"/><path d="M-45 371 C110 329.2 150 460 399 525 S700 588 969 486 S1210 501 1485 287" opacity="0.069"/><path d="M-45 376.5 C110 333.3 150 461.5 399 530 S700 591 969 490 S1210 509 1485 292" opacity="0.064"/><path d="M-45 382 C110 337.4 150 463 399 535 S700 594 969 494 S1210 517 1485 297" opacity="0.060"/></svg>
+		</div>
+		<nav aria-label="站点导航">
+			<div class="brand">
+				<img src="assets/stoneflow.png" width="32" height="32" alt="" />StoneFlow
+			</div>
+			<div class="links">
+				<a href="#help">安装指南</a><a href="https://github.com/sty20030818/stoneflow-releases/releases">更新日志</a
+				><a href="https://github.com/sty20030818/stoneflow-releases">GitHub <svg aria-hidden="true" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#arrow"/></svg></a>
+			</div>
+		</nav>
+		<main>
+			<section class="intro">
+				<h1>项目和任务，<em>一目了然。</em></h1>
+				<p class="lead">用 StoneFlow 整理项目、安排任务，<span>专注今天要做的事。</span></p>
+				<!-- stoneflow:actions:start -->
+<div class="actions"><div class="pending"><svg aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#clock"/></svg>首个版本正在准备中。</div></div>
+<!-- stoneflow:actions:end -->
+				<figure>
+					<picture>
+						<source media="(prefers-color-scheme: dark)" srcset="assets/workspace-dark.webp" />
+						<img
+							src="assets/workspace.webp"
+							alt="StoneFlow 工作台，左侧切换项目，右侧查看项目中的任务"
+							width="2304"
+							height="1296"
+							style="height: auto"
+						/>
+					</picture>
+				</figure>
+			</section>
+			<section class="downloads" id="platform">
+				<!-- stoneflow:platforms:start -->
+<h2>平台支持</h2><div class="item"><div class="platform"><svg aria-hidden="true" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#apple"/></svg><div><h3>Mac</h3><p>Apple 芯片 · macOS 14+</p></div></div><span class="unsupported">准备中</span></div>
+<div class="item"><div class="platform"><svg aria-hidden="true" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#win"/></svg><div><h3>Windows</h3><p>Windows 11 x64 · WebView2</p></div></div><span class="unsupported">暂未开放</span></div>
+<!-- stoneflow:platforms:end -->
+				<details id="help">
+					<summary>如何在 Mac 上安装？ <svg aria-hidden="true" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#down"/></svg></summary>
+					<p>
+						打开下载的 DMG，将 StoneFlow 拖入「应用程序」。StoneFlow 未经 Apple 公证，macOS
+						可能阻止打开。请保留系统防护。如遇文件损坏、恶意软件或来源不明的警告，请停止安装。
+					</p>
+				</details>
+				<!-- stoneflow:windows:start -->
+
+<!-- stoneflow:windows:end -->
+				<details>
+					<summary>如何获取更新？ <svg aria-hidden="true" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#down"/></svg></summary>
+					<p>
+						进入「设置 →
+						关于与更新」，点「检查更新」。如有可用更新，可在此完成下载并重启应用。历史发行可能已经停发，请以本页推荐为准。
+					</p>
+				</details>
+			</section>
+		</main>
+		<footer>
+			<div>© StoneFlow</div>
+			<div class="footlinks">
+				<a href="https://github.com/sty20030818/stoneflow-releases/issues">问题反馈</a><a href="https://github.com/sty20030818/stoneflow-releases/blob/main/VERIFY.md">安装包验证</a
+				><a href="https://github.com/sty20030818/stoneflow-releases/blob/main/THIRD-PARTY-NOTICES.md">第三方声明</a>
+			</div>
+		</footer>
+	</body>
+</html>
