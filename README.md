@@ -6,7 +6,12 @@
 
 <!-- stoneflow:downloads:start -->
 
-首个版本正在准备中。
+当前版本供维护者验证发行流程，在线服务暂未开放，其他设备暂时无法登录。
+
+### 正式版 0.1.0
+
+- [下载 Mac 版 · DMG](https://github.com/sty20030818/stoneflow-releases/releases/download/v0.1.0/StoneFlow_0.1.0_aarch64.dmg) · Apple 芯片 · macOS 14+
+- [更新说明](https://github.com/sty20030818/stoneflow-releases/releases/tag/v0.1.0)
 
 <!-- stoneflow:downloads:end -->
 
