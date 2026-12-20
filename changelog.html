@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="referrer" content="no-referrer" />
+		<meta
+			http-equiv="Content-Security-Policy"
+			content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'"
+		/>
+		<link rel="icon" href="assets/stoneflow.png" />
+		<title>StoneFlow · 更新日志</title>
+		<style>
+			:root {
+				color-scheme: light dark;
+				--text: #1f202c;
+				--desc: #5c6074;
+				--line: #e3e4ed;
+				--accent: #565dc4;
+				background: #fcfcff;
+			}
+			@media (prefers-color-scheme: dark) {
+				:root {
+					--text: #f4f5ff;
+					--desc: #b4b5c9;
+					--line: #353744;
+					--accent: #b2b7ff;
+					background: #14151b;
+				}
+			}
+			body {
+				width: min(89%, 720px);
+				margin: auto;
+				padding-bottom: 25vh;
+				color: var(--text);
+				font:
+					1rem/1.75 -apple-system,
+					BlinkMacSystemFont,
+					'PingFang SC',
+					'Microsoft YaHei',
+					system-ui,
+					sans-serif;
+				overflow-wrap: anywhere;
+			}
+			header,
+			nav,
+			.brand {
+				display: flex;
+				gap: 1.4rem;
+				align-items: center;
+				flex-wrap: wrap;
+			}
+			header {
+				padding: 1.5rem 0;
+				justify-content: space-between;
+			}
+			.brand {
+				gap: 0.6rem;
+				font-weight: 650;
+				font-size: 1.3rem;
+				letter-spacing: -0.03em;
+			}
+			a {
+				color: var(--desc);
+				text-underline-offset: 0.3em;
+			}
+			:focus-visible {
+				outline: 3px solid var(--accent);
+				outline-offset: 4px;
+			}
+			h1 {
+				font-size: clamp(2rem, 6vw, 2.6rem);
+				margin: 1.5rem 0 0.8rem;
+			}
+			nav a {
+				border-bottom: 3px solid transparent;
+				padding: 0.5rem 0;
+				text-decoration: none;
+			}
+			.beta {
+				display: none;
+			}
+			#beta:target .beta,
+			.beta:target {
+				display: block;
+			}
+			#beta:has(.beta:target) .beta {
+				display: block;
+			}
+			#beta:target .stable-empty,
+			#beta:has(.beta:target) .stable-empty {
+				display: none;
+			}
+			#beta:not(:target, :has(.beta:target)) a[href='#stable'],
+			#beta:is(:target, :has(.beta:target)) a[href='#beta'] {
+				color: var(--accent);
+				font-weight: 650;
+				border-color: currentColor;
+			}
+			a:hover {
+				color: var(--accent);
+				text-decoration: underline;
+			}
+			article,
+			.empty {
+				padding: 2rem 0;
+				border-top: 1px solid var(--line);
+				scroll-margin-top: 1rem;
+			}
+			time,
+			.empty {
+				font-size: 0.9rem;
+				color: var(--desc);
+			}
+			h2 {
+				font-size: 1.3rem;
+				margin: 0.25rem 0 0.8rem;
+			}
+			h3 {
+				font-size: 1rem;
+				margin: 1rem 0 0.25rem;
+				color: var(--accent);
+			}
+			p {
+				margin: 0;
+				white-space: pre-wrap;
+			}
+		</style>
+	</head>
+	<body id="beta">
+		<header id="stable">
+			<span class="brand"
+				><img src="assets/stoneflow.png" width="32" height="32" alt="" />StoneFlow</span
+			>
+			<a href="index.html">返回下载页</a>
+		</header>
+		<main>
+			<h1>更新日志</h1>
+			<article id="v0.1.0"><time>2026-12-17</time><h2>0.1.0 · 首个正式版</h2><p>StoneFlow 首次在 Mac 上发布。
+
+新增
+
+- 支持创建、编辑和管理任务。
+- 支持通过项目整理待办事项。
+- 支持批量处理任务及回收站恢复。
+- 支持调整外观、语言和窗口行为。
+- 支持检查应用更新。
+
+首版仅支持搭载 Apple 芯片的 Mac。</p></article>
+		</main>
+	</body>
+</html>
