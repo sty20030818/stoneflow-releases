@@ -14,6 +14,12 @@ StoneFlow 目前仅供维护者本人使用，暂不开放注册。
 - [下载 Windows 版 · EXE](https://github.com/sty20030818/stoneflow-releases/releases/download/v0.1.1/StoneFlow_0.1.1_x64-setup.exe) · Windows 11 x64 · WebView2
 - [更新说明](https://github.com/sty20030818/stoneflow-releases/releases/tag/v0.1.1)
 
+### Beta 0.1.2-beta.1
+
+- [下载 Mac 版 · DMG](https://github.com/sty20030818/stoneflow-releases/releases/download/v0.1.2-beta.1/StoneFlow_0.1.2-beta.1_aarch64.dmg) · Apple 芯片 · macOS 14+
+- [下载 Windows 版 · EXE](https://github.com/sty20030818/stoneflow-releases/releases/download/v0.1.2-beta.1/StoneFlow_0.1.2-beta.1_x64-setup.exe) · Windows 11 x64 · WebView2
+- [更新说明](https://github.com/sty20030818/stoneflow-releases/releases/tag/v0.1.2-beta.1)
+
 <!-- stoneflow:downloads:end -->
 
 日常使用建议选正式版。Beta 可提前体验新功能，可能不稳定。请以本页推荐为准，[更新日志](https://sty20030818.github.io/stoneflow-releases/changelog.html)中的历史版本可能已经停发。
