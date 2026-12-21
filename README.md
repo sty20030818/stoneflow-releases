@@ -6,7 +6,13 @@
 
 <!-- stoneflow:downloads:start -->
 
-首个版本正在准备中。
+StoneFlow 目前仅供维护者本人使用，暂不开放注册。
+
+### 正式版 0.1.1
+
+- [下载 Mac 版 · DMG](https://github.com/sty20030818/stoneflow-releases/releases/download/v0.1.1/StoneFlow_0.1.1_aarch64.dmg) · Apple 芯片 · macOS 14+
+- [下载 Windows 版 · EXE](https://github.com/sty20030818/stoneflow-releases/releases/download/v0.1.1/StoneFlow_0.1.1_x64-setup.exe) · Windows 11 x64 · WebView2
+- [更新说明](https://github.com/sty20030818/stoneflow-releases/releases/tag/v0.1.1)
 
 <!-- stoneflow:downloads:end -->
 
