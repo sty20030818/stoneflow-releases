@@ -1,6 +1,6 @@
 # StoneFlow 桌面版第三方声明
 
-适用于 StoneFlow 0.1.1、0.1.2-beta.1 桌面版，支持 macOS（Apple 芯片）和 Windows 11 x64。
+适用于 StoneFlow 0.1.1、0.1.2-beta.1、0.1.2-beta.2 桌面版，支持 macOS（Apple 芯片）和 Windows 11 x64。
 
 感谢各项目的作者与贡献者。下列版权和许可适用于相应的第三方组件，不授予 StoneFlow 产品源码的使用许可。
 
@@ -41,20 +41,28 @@
 | 组件与版本 | 许可 | 声明 |
 | --- | --- | --- |
 | `@base-ui/react` 1.9.0 | MIT | [N004](#n004) |
+| `@base-ui/react` 1.10.0 | MIT | [N004](#n004) |
 | `@base-ui/utils` 0.5.0 | MIT | [N004](#n004) |
+| `@base-ui/utils` 0.6.0 | MIT | [N004](#n004) |
 | `@date-fns/tz` 1.5.0 | MIT | [N005](#n005) |
 | `@daypicker/react` 10.0.3 | MIT | [N017](#n017) |
 | `@floating-ui/core` 1.8.0 | MIT | [N006](#n006) |
+| `@floating-ui/core` 1.8.1 | MIT | [N006](#n006) |
 | `@floating-ui/dom` 1.8.0 | MIT | [N006](#n006) |
+| `@floating-ui/dom` 1.8.1 | MIT | [N006](#n006) |
 | `@floating-ui/react-dom` 2.1.9 | MIT | [N006](#n006) |
+| `@floating-ui/react-dom` 2.1.10 | MIT | [N006](#n006) |
 | `@floating-ui/utils` 0.2.12 | MIT | [N006](#n006) |
+| `@floating-ui/utils` 0.2.13 | MIT | [N006](#n006) |
 | `@internationalized/date` 3.12.4 | Apache-2.0 | [N007](#n007) |
 | `@mingcute/icons` 3.1.0 | Apache-2.0 | [N008](#n008) |
 | `@mingcute/react` 3.1.0 | Apache-2.0 | [N008](#n008) |
 | `@stylexjs/stylex` 0.19.2 | MIT | [N009](#n009) |
 | `@tanstack/history` 1.162.5 | MIT | [N010](#n010) |
 | `@tanstack/query-core` 5.108.7 | MIT | [N010](#n010) |
+| `@tanstack/query-core` 5.108.9 | MIT | [N010](#n010) |
 | `@tanstack/react-query` 5.108.7 | MIT | [N010](#n010) |
+| `@tanstack/react-query` 5.108.9 | MIT | [N010](#n010) |
 | `@tanstack/react-router` 1.171.0 | MIT | [N010](#n010) |
 | `@tanstack/react-store` 0.11.4 | MIT | [N011](#n011) |
 | `@tanstack/router-core` 1.172.0 | MIT | [N010](#n010) |
@@ -62,8 +70,11 @@
 | `@tauri-apps/api` 2.13.0 | Apache-2.0 OR MIT | [N012](#n012) [N013](#n013) |
 | `date-fns` 4.4.0 | MIT | [N014](#n014) |
 | `framer-motion` 15.0.2 | MIT | [N015](#n015) |
+| `framer-motion` 15.0.3 | MIT | [N015](#n015) |
 | `motion` 15.0.2 | MIT | [N016](#n016) |
+| `motion` 15.0.3 | MIT | [N016](#n016) |
 | `motion-dom` 15.0.2 | MIT | [N016](#n016) |
+| `motion-dom` 15.0.3 | MIT | [N016](#n016) |
 | `motion-utils` 15.0.0 | MIT | [N016](#n016) |
 | `react-day-picker` 10.0.3 | MIT | [N017](#n017) |
 | `react-dom` 19.3.1 | MIT | [N009](#n009) |
@@ -80,6 +91,7 @@
 | --- | --- | --- |
 | `@inlang/paraglide-js` 3.5.1 | MIT | [N213](#n213) |
 | `@voidzero-dev/vite-plus-core` 8.4.2000 | MIT | [N214](#n214) |
+| `@voidzero-dev/vite-plus-core` 8.4.4001 | MIT | [N214](#n214) |
 | Vite（随 Vite-Plus core 分发） | MIT | [N215](#n215) |
 | Rolldown（随 Vite-Plus core 分发） | MIT | [N216](#n216) [N217](#n217) [N218](#n218) |
 
@@ -96,9 +108,11 @@
 | `base64` 0.23.1 | MIT OR Apache-2.0 | [N008](#n008) [N031](#n031) |
 | `bitflags` 2.13.2 | MIT OR Apache-2.0 | [N008](#n008) [N033](#n033) |
 | `block-buffer` 0.12.2 | MIT OR Apache-2.0 | [N008](#n008) [N034](#n034) |
+| `block-buffer` 0.12.3 | MIT OR Apache-2.0 | [N008](#n008) [N034](#n034) |
 | `block2` 0.6.2 | MIT | [N035](#n035) [N036](#n036) |
 | `brotli-decompressor` 6.4.2 | BSD-3-Clause/MIT | [N027](#n027) |
 | `brotli` 9.1.5 | BSD-3-Clause AND MIT | [N027](#n027) [N037](#n037) |
+| `brotli` 9.1.6 | BSD-3-Clause AND MIT | [N027](#n027) [N037](#n037) |
 | `bytes` 1.12.2 | MIT | [N038](#n038) |
 | `cfb` 0.14.0 | MIT | [N041](#n041) |
 | `cfg-if` 1.0.5 | MIT OR Apache-2.0 | [N008](#n008) [N040](#n040) |
@@ -115,6 +129,7 @@
 | `crossbeam-utils` 0.8.23 | MIT OR Apache-2.0 | [N008](#n008) [N050](#n050) |
 | `crypto-common` 0.2.2 | MIT OR Apache-2.0 | [N008](#n008) [N052](#n052) |
 | `ctor` 1.0.14 | Apache-2.0 OR MIT | [N048](#n048) [N023](#n023) |
+| `ctor` 1.0.15 | Apache-2.0 OR MIT | [N048](#n048) [N023](#n023) |
 | `deranged` 0.5.9 | MIT OR Apache-2.0 | [N055](#n055) [N056](#n056) |
 | `digest` 0.11.3 | MIT OR Apache-2.0 | [N008](#n008) [N058](#n058) |
 | `dirs-sys` 0.5.0 | MIT OR Apache-2.0 | [N059](#n059) [N060](#n060) |
@@ -125,6 +140,7 @@
 | `embed_plist` 1.2.2 | MIT OR Apache-2.0 | [N008](#n008) [N066](#n066) |
 | `equivalent` 1.0.3 | Apache-2.0 OR MIT | [N008](#n008) [N067](#n067) |
 | `erased-serde` 0.4.11 | MIT OR Apache-2.0 | [N012](#n012) [N023](#n023) |
+| `erased-serde` 0.4.12 | MIT OR Apache-2.0 | [N012](#n012) [N023](#n023) |
 | `errno` 0.3.15 | MIT OR Apache-2.0 | [N008](#n008) [N068](#n068) |
 | `fastrand` 2.5.0 | Apache-2.0 OR MIT | [N008](#n008) [N023](#n023) |
 | `fdeflate` 0.3.7 | MIT OR Apache-2.0 | [N012](#n012) [N036](#n036) |
@@ -168,6 +184,7 @@
 | `jsonptr` 0.8.2 | MIT OR Apache-2.0 | [N099](#n099) [N100](#n100) |
 | `keyboard-types` 0.8.3 | MIT OR Apache-2.0 | [N008](#n008) [N101](#n101) |
 | `libc` 0.2.191 | MIT OR Apache-2.0 | [N012](#n012) [N102](#n102) |
+| `libc` 0.2.192 | MIT OR Apache-2.0 | [N012](#n012) [N102](#n102) |
 | `litemap` 0.8.3 | Unicode-3.0 | [N091](#n091) |
 | `log` 0.4.35 | MIT OR Apache-2.0 | [N008](#n008) [N033](#n033) |
 | `memchr` 2.8.4 | Unlicense OR MIT | [N024](#n024) [N025](#n025) [N026](#n026) |
@@ -177,6 +194,7 @@
 | `miniz_oxide` 0.9.1 | MIT OR Zlib OR Apache-2.0 | [N106](#n106) [N012](#n012) [N107](#n107) |
 | `mio` 1.2.6 | MIT | [N108](#n108) |
 | `muda` 0.22.2 | Apache-2.0 OR MIT | [N008](#n008) [N109](#n109) [N110](#n110) |
+| `muda` 0.22.3 | Apache-2.0 OR MIT | [N008](#n008) [N109](#n109) [N110](#n110) |
 | `native-tls` 0.2.18 | MIT OR Apache-2.0 | [N048](#n048) [N111](#n111) |
 | `num-conv` 0.2.2 | MIT OR Apache-2.0 | [N012](#n012) [N113](#n113) |
 | `num-traits` 0.2.19 | MIT OR Apache-2.0 | [N008](#n008) [N033](#n033) |
@@ -200,6 +218,7 @@
 | `phf_shared` 0.14.0 | MIT | [N116](#n116) |
 | `pin-project-lite` 0.2.19 | Apache-2.0 OR MIT | [N012](#n012) [N023](#n023) |
 | `plist` 1.10.5 | MIT | [N117](#n117) |
+| `plist` 1.11.0 | MIT | [N117](#n117) |
 | `png` 0.18.1 | MIT OR Apache-2.0 | [N008](#n008) [N118](#n118) |
 | `potential_utf` 0.1.6 | Unicode-3.0 | [N091](#n091) |
 | `powerfmt` 0.2.1 | MIT OR Apache-2.0 | [N119](#n119) [N120](#n120) |
@@ -227,6 +246,7 @@
 | `siphasher` 1.0.5 | MIT OR Apache-2.0 | [N145](#n145) [N008](#n008) [N023](#n023) |
 | `slab` 0.4.12 | MIT | [N146](#n146) |
 | `smallvec` 1.16.6 | MIT OR Apache-2.0 | [N008](#n008) [N147](#n147) |
+| `smallvec` 1.16.7 | MIT OR Apache-2.0 | [N008](#n008) [N147](#n147) |
 | `socket2` 0.6.7 | MIT OR Apache-2.0 | [N008](#n008) [N040](#n040) |
 | `stable_deref_trait` 1.2.1 | MIT OR Apache-2.0 | [N008](#n008) [N148](#n148) |
 | `sync_wrapper` 1.0.3 | Apache-2.0 | [N012](#n012) |
@@ -245,6 +265,7 @@
 | `tokio-native-tls` 0.3.1 | MIT | [N164](#n164) |
 | `tokio-util` 0.7.20 | MIT | [N165](#n165) |
 | `tokio` 1.54.2 | MIT | [N165](#n165) |
+| `tokio` 1.55.0 | MIT | [N165](#n165) |
 | `toml` 1.2.3+spec-1.1.0 | MIT OR Apache-2.0 | [N137](#n137) [N138](#n138) |
 | `toml_datetime` 1.1.3+spec-1.1.0 | MIT OR Apache-2.0 | [N137](#n137) [N138](#n138) |
 | `toml_parser` 1.1.7+spec-1.1.0 | MIT OR Apache-2.0 | [N137](#n137) [N138](#n138) |
@@ -255,6 +276,7 @@
 | `tower` 0.5.3 | MIT | [N167](#n167) |
 | `tracing-core` 0.1.37 | MIT | [N164](#n164) [N168](#n168) |
 | `tracing` 0.1.44 | MIT | [N164](#n164) |
+| `tracing` 0.1.45 | MIT | [N164](#n164) |
 | `tray-icon` 0.27.0 | MIT OR Apache-2.0 | [N008](#n008) [N109](#n109) [N169](#n169) |
 | `try-lock` 0.2.5 | MIT | [N170](#n170) |
 | `typeid` 1.0.3 | MIT OR Apache-2.0 | [N012](#n012) [N023](#n023) |
@@ -293,6 +315,7 @@
 | `cargo_metadata` 0.23.1 | MIT | [N023](#n023) |
 | `cargo_toml` 1.0.1 | Apache-2.0 OR MIT | [N039](#n039) |
 | `cc` 1.14.0 | MIT OR Apache-2.0 | [N008](#n008) [N040](#n040) |
+| `cc` 1.15.0 | MIT OR Apache-2.0 | [N008](#n008) [N040](#n040) |
 | `cssparser-macros` 0.7.1 | MPL-2.0 | [N053](#n053) |
 | `cssparser` 0.38.0 | MPL-2.0 | [N053](#n053) |
 | `darling` 0.24.1 | MIT | [N054](#n054) |
@@ -302,6 +325,7 @@
 | `derive_more` 2.1.1 | MIT | [N057](#n057) |
 | `displaydoc` 0.2.7 | MIT OR Apache-2.0 | [N008](#n008) [N023](#n023) |
 | `dom_query` 0.30.0 | MIT | [N062](#n062) |
+| `dom_query` 0.30.1 | MIT | [N062](#n062) |
 | `dtoa-short` 0.3.5 | MPL-2.0 | [N053](#n053) |
 | `dtoa` 1.0.11 | MIT OR Apache-2.0 | [N012](#n012) [N023](#n023) |
 | `dyn-clone` 1.0.20 | MIT OR Apache-2.0 | [N012](#n012) [N023](#n023) |
@@ -328,6 +352,7 @@
 | `proc-macro2` 1.0.107 | MIT OR Apache-2.0 | [N012](#n012) [N023](#n023) |
 | `quote` 1.0.47 | MIT OR Apache-2.0 | [N012](#n012) [N023](#n023) |
 | `rustc-hash` 2.1.4 | Apache-2.0 OR MIT | [N012](#n012) [N023](#n023) |
+| `rustc-hash` 2.1.5 | Apache-2.0 OR MIT | [N012](#n012) [N023](#n023) |
 | `rustc_version` 0.4.1 | MIT OR Apache-2.0 | [N008](#n008) [N103](#n103) |
 | `schemars` 0.8.22 | MIT | [N133](#n133) |
 | `schemars_derive` 0.8.22 | MIT | [N133](#n133) |
@@ -373,17 +398,27 @@
 | `webview2-com-sys` 0.39.1 | MIT | [N200](#n200) |
 | `winapi-util` 0.1.11 | Unlicense OR MIT | [N024](#n024) [N132](#n132) [N026](#n026) |
 | `windows` 0.62.2 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
+| `windows` 0.101.0 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
 | `windows-collections` 0.3.2 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
+| `windows-collections` 0.101.0 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
 | `windows-core` 0.62.2 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
+| `windows-core` 0.101.0 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
 | `windows-future` 0.3.2 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
+| `windows-future` 0.101.0 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
 | `windows-link` 0.101.0 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
 | `windows-link` 0.2.1 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
 | `windows-numerics` 0.3.1 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
+| `windows-numerics` 0.101.0 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
+| `windows-reference` 0.101.0 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
 | `windows-result` 0.4.1 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
+| `windows-result` 0.101.0 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
 | `windows-strings` 0.5.1 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
+| `windows-strings` 0.101.0 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
 | `windows-sys` 0.101.0 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
 | `windows-sys` 0.61.2 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
 | `windows-threading` 0.2.1 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
+| `windows-threading` 0.101.0 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
+| `windows-time` 0.101.0 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
 | `windows-version` 0.1.7 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
 
 ## Windows 新增构建依赖与过程宏
@@ -392,7 +427,9 @@
 | --- | --- | --- |
 | `webview2-com-macros` 0.8.1 | MIT | [N200](#n200) |
 | `windows-implement` 0.60.2 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
+| `windows-implement` 0.101.0 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
 | `windows-interface` 0.59.3 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
+| `windows-interface` 0.101.0 | MIT OR Apache-2.0 | [N201](#n201) [N202](#n202) |
 
 ## Windows 目标元数据中的其他组件
 
@@ -403,6 +440,7 @@
 | `vswhom-sys` 0.1.3 | MIT | [N198](#n198) [N199](#n199) |
 | `winreg` 0.56.0 | MIT | [N203](#n203) |
 | `zlib-rs` 0.6.9 | Zlib | [N204](#n204) |
+| `zlib-rs` 0.6.10 | Zlib | [N204](#n204) |
 
 ## Windows 加载器与安装组件
 
@@ -846,7 +884,7 @@ limitations under the License.
 
 ### N004
 
-`@base-ui/react@1.9.0` · `@base-ui/utils@0.5.0`
+`@base-ui/react@1.9.0` · `@base-ui/react@1.10.0` · `@base-ui/utils@0.5.0` · `@base-ui/utils@0.6.0`
 
 ```text
 MIT License
@@ -890,7 +928,7 @@ THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR I
 
 ### N006
 
-`@floating-ui/core@1.8.0` · `@floating-ui/dom@1.8.0` · `@floating-ui/react-dom@2.1.9` · `@floating-ui/utils@0.2.12`
+`@floating-ui/core@1.8.0` · `@floating-ui/core@1.8.1` · `@floating-ui/dom@1.8.0` · `@floating-ui/dom@1.8.1` · `@floating-ui/react-dom@2.1.9` · `@floating-ui/react-dom@2.1.10` · `@floating-ui/utils@0.2.12` · `@floating-ui/utils@0.2.13`
 
 ```text
 MIT License
@@ -1125,7 +1163,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ### N008
 
-`@mingcute/icons@3.1.0` · `@mingcute/react@3.1.0` · `atomic-waker@1.1.2` · `autocfg@1.5.2` · `base64@0.21.7` · `base64@0.23.1` · `bit-set@0.11.1` · `bit-vec@0.10.2` · `bitflags@2.13.2` · `block-buffer@0.12.2` · `camino@1.2.6` · `cc@1.14.0` · `cfg-if@1.0.5` · `const-oid@0.10.3` · `core-foundation-sys@0.8.7` · `core-foundation@0.10.1` · `core-graphics-types@0.2.0` · `core-graphics@0.25.0` · `cpufeatures@0.3.2` · `crossbeam-channel@0.5.17` · `crossbeam-utils@0.8.23` · `crypto-common@0.2.2` · `digest@0.11.3` · `dispatch2@0.3.1` · `displaydoc@0.2.7` · `embed_plist@1.2.2` · `equivalent@1.0.3` · `errno@0.3.15` · `fastrand@2.5.0` · `filetime@0.2.30` · `find-msvc-tools@0.1.18` · `flate2@1.1.11` · `fnv@1.0.7` · `form_urlencoded@1.2.3` · `glob@0.3.4` · `hashbrown@0.12.3` · `hashbrown@0.17.2` · `heck@0.5.0` · `html5ever@0.40.1` · `httparse@1.10.1` · `hybrid-array@0.4.16` · `hyper-tls@0.6.0` · `idna@1.1.0` · `idna_adapter@1.2.2` · `indexmap@1.9.3` · `indexmap@2.15.0` · `keyboard-types@0.8.3` · `lock_api@0.4.14` · `log@0.4.35` · `markup5ever@0.40.0` · `mime@0.3.18` · `muda@0.22.2` · `num-traits@0.2.19` · `objc2-app-kit@0.3.2` · `objc2-core-foundation@0.3.2` · `objc2-core-graphics@0.3.2` · `objc2-core-services@0.3.2` · `objc2-exception-helper@0.1.1` · `objc2-osa-kit@0.3.2` · `objc2-quartz-core@0.3.2` · `objc2-service-management@0.3.2` · `objc2-web-kit@0.3.2` · `once_cell@1.21.4` · `parking_lot@0.12.5` · `parking_lot_core@0.9.12` · `percent-encoding@2.3.2` · `png@0.18.1` · `regex-automata@0.4.19` · `regex-syntax@0.8.12` · `regex@1.13.2` · `rustc_version@0.4.1` · `rustix@1.1.6` · `scopeguard@1.2.0` · `security-framework-sys@2.17.0` · `security-framework@3.7.0` · `serde_with@3.25.0` · `serde_with_macros@3.25.0` · `serialize-to-javascript-impl@0.1.2` · `serialize-to-javascript@0.1.2` · `servo_arc@0.5.0` · `sha2@0.11.3` · `siphasher@1.0.5` · `smallvec@1.16.6` · `socket2@0.6.7` · `stable_deref_trait@1.2.1` · `static_vcruntime@3.0.0` · `string_cache@0.11.0` · `string_cache_codegen@0.11.2` · `tar@0.4.47` · `tempfile@3.27.0` · `tendril@0.5.1` · `tray-icon@0.27.0` · `url@2.5.9` · `utf8_iter@1.1.0` · `utf_types@1.0.0` · `uuid@1.29.3` · `version_check@0.9.5` · `web_atoms@0.3.0` · `window-vibrancy@0.8.1` · `wry@0.58.2` · `xattr@1.7.0` · `zeroize@1.9.2` · `Rust 标准库 1.100.1` · `addr2line@0.27.1` · `cfg-if@1.0.4` · `getopts@0.2.24` · `gimli@0.34.0` · `hashbrown@0.17.1` · `object@0.39.1` · `rustc-demangle@0.1.28`
+`@mingcute/icons@3.1.0` · `@mingcute/react@3.1.0` · `atomic-waker@1.1.2` · `autocfg@1.5.2` · `base64@0.21.7` · `base64@0.23.1` · `bit-set@0.11.1` · `bit-vec@0.10.2` · `bitflags@2.13.2` · `block-buffer@0.12.2` · `block-buffer@0.12.3` · `camino@1.2.6` · `cc@1.14.0` · `cc@1.15.0` · `cfg-if@1.0.5` · `const-oid@0.10.3` · `core-foundation-sys@0.8.7` · `core-foundation@0.10.1` · `core-graphics-types@0.2.0` · `core-graphics@0.25.0` · `cpufeatures@0.3.2` · `crossbeam-channel@0.5.17` · `crossbeam-utils@0.8.23` · `crypto-common@0.2.2` · `digest@0.11.3` · `dispatch2@0.3.1` · `displaydoc@0.2.7` · `embed_plist@1.2.2` · `equivalent@1.0.3` · `errno@0.3.15` · `fastrand@2.5.0` · `filetime@0.2.30` · `find-msvc-tools@0.1.18` · `flate2@1.1.11` · `fnv@1.0.7` · `form_urlencoded@1.2.3` · `glob@0.3.4` · `hashbrown@0.12.3` · `hashbrown@0.17.2` · `heck@0.5.0` · `html5ever@0.40.1` · `httparse@1.10.1` · `hybrid-array@0.4.16` · `hyper-tls@0.6.0` · `idna@1.1.0` · `idna_adapter@1.2.2` · `indexmap@1.9.3` · `indexmap@2.15.0` · `keyboard-types@0.8.3` · `lock_api@0.4.14` · `log@0.4.35` · `markup5ever@0.40.0` · `mime@0.3.18` · `muda@0.22.2` · `muda@0.22.3` · `num-traits@0.2.19` · `objc2-app-kit@0.3.2` · `objc2-core-foundation@0.3.2` · `objc2-core-graphics@0.3.2` · `objc2-core-services@0.3.2` · `objc2-exception-helper@0.1.1` · `objc2-osa-kit@0.3.2` · `objc2-quartz-core@0.3.2` · `objc2-service-management@0.3.2` · `objc2-web-kit@0.3.2` · `once_cell@1.21.4` · `parking_lot@0.12.5` · `parking_lot_core@0.9.12` · `percent-encoding@2.3.2` · `png@0.18.1` · `regex-automata@0.4.19` · `regex-syntax@0.8.12` · `regex@1.13.2` · `rustc_version@0.4.1` · `rustix@1.1.6` · `scopeguard@1.2.0` · `security-framework-sys@2.17.0` · `security-framework@3.7.0` · `serde_with@3.25.0` · `serde_with_macros@3.25.0` · `serialize-to-javascript-impl@0.1.2` · `serialize-to-javascript@0.1.2` · `servo_arc@0.5.0` · `sha2@0.11.3` · `siphasher@1.0.5` · `smallvec@1.16.6` · `smallvec@1.16.7` · `socket2@0.6.7` · `stable_deref_trait@1.2.1` · `static_vcruntime@3.0.0` · `string_cache@0.11.0` · `string_cache_codegen@0.11.2` · `tar@0.4.47` · `tempfile@3.27.0` · `tendril@0.5.1` · `tray-icon@0.27.0` · `url@2.5.9` · `utf8_iter@1.1.0` · `utf_types@1.0.0` · `uuid@1.29.3` · `version_check@0.9.5` · `web_atoms@0.3.0` · `window-vibrancy@0.8.1` · `wry@0.58.2` · `xattr@1.7.0` · `zeroize@1.9.2` · `Rust 标准库 1.100.1` · `addr2line@0.27.1` · `cfg-if@1.0.4` · `getopts@0.2.24` · `gimli@0.34.0` · `hashbrown@0.17.1` · `object@0.39.1` · `rustc-demangle@0.1.28`
 
 ```text
                                  Apache License
@@ -1361,7 +1399,7 @@ SOFTWARE.
 
 ### N010
 
-`@tanstack/history@1.162.5` · `@tanstack/query-core@5.108.7` · `@tanstack/react-query@5.108.7` · `@tanstack/react-router@1.171.0` · `@tanstack/router-core@1.172.0`
+`@tanstack/history@1.162.5` · `@tanstack/query-core@5.108.7` · `@tanstack/query-core@5.108.9` · `@tanstack/react-query@5.108.7` · `@tanstack/react-query@5.108.9` · `@tanstack/react-router@1.171.0` · `@tanstack/router-core@1.172.0`
 
 ```text
 MIT License
@@ -1417,7 +1455,7 @@ SOFTWARE.
 
 ### N012
 
-`@tauri-apps/api@2.13.0` · `anyhow@1.0.105` · `dtoa@1.0.11` · `dyn-clone@1.0.20` · `erased-serde@0.4.11` · `fdeflate@0.3.7` · `itoa@1.0.19` · `libc@0.2.191` · `miniz_oxide@0.8.9` · `miniz_oxide@0.9.1` · `num-conv@0.2.2` · `osakit@0.3.1` · `pin-project-lite@0.2.19` · `proc-macro2@1.0.107` · `quote@1.0.47` · `raw-window-handle@0.6.2` · `rustc-hash@2.1.4` · `semver@1.0.28` · `serde-untagged@0.1.9` · `serde@1.0.230` · `serde_core@1.0.230` · `serde_derive@1.0.230` · `serde_derive_internals@0.29.1` · `serde_json@1.0.157` · `serde_repr@0.1.21` · `syn@2.0.119` · `syn@3.0.10` · `sync_wrapper@1.0.3` · `tauri-build@2.8.1` · `tauri-codegen@2.8.1` · `tauri-macros@2.8.1` · `tauri-plugin-updater@2.14.1` · `tauri-plugin@2.8.1` · `tauri-runtime-wry@2.14.0` · `tauri-runtime@2.13.1` · `tauri-utils@2.11.1` · `tauri@2.13.1` · `thiserror-impl@2.0.21` · `thiserror@2.0.21` · `time-core@0.1.9` · `time-macros@0.2.32` · `time@0.3.55` · `typeid@1.0.3` · `unicode-ident@1.0.27` · `libc@0.2.189` · `rustc-literal-escaper@0.0.8` · `nsis-tauri-utils@0.6.1`
+`@tauri-apps/api@2.13.0` · `anyhow@1.0.105` · `dtoa@1.0.11` · `dyn-clone@1.0.20` · `erased-serde@0.4.11` · `erased-serde@0.4.12` · `fdeflate@0.3.7` · `itoa@1.0.19` · `libc@0.2.191` · `libc@0.2.192` · `miniz_oxide@0.8.9` · `miniz_oxide@0.9.1` · `num-conv@0.2.2` · `osakit@0.3.1` · `pin-project-lite@0.2.19` · `proc-macro2@1.0.107` · `quote@1.0.47` · `raw-window-handle@0.6.2` · `rustc-hash@2.1.4` · `rustc-hash@2.1.5` · `semver@1.0.28` · `serde-untagged@0.1.9` · `serde@1.0.230` · `serde_core@1.0.230` · `serde_derive@1.0.230` · `serde_derive_internals@0.29.1` · `serde_json@1.0.157` · `serde_repr@0.1.21` · `syn@2.0.119` · `syn@3.0.10` · `sync_wrapper@1.0.3` · `tauri-build@2.8.1` · `tauri-codegen@2.8.1` · `tauri-macros@2.8.1` · `tauri-plugin-updater@2.14.1` · `tauri-plugin@2.8.1` · `tauri-runtime-wry@2.14.0` · `tauri-runtime@2.13.1` · `tauri-utils@2.11.1` · `tauri@2.13.1` · `thiserror-impl@2.0.21` · `thiserror@2.0.21` · `time-core@0.1.9` · `time-macros@0.2.32` · `time@0.3.55` · `typeid@1.0.3` · `unicode-ident@1.0.27` · `libc@0.2.189` · `rustc-literal-escaper@0.0.8` · `nsis-tauri-utils@0.6.1`
 
 ```text
                                  Apache License
@@ -1656,7 +1694,7 @@ SOFTWARE.
 
 ### N015
 
-`framer-motion@15.0.2`
+`framer-motion@15.0.2` · `framer-motion@15.0.3`
 
 ```text
 The MIT License (MIT)
@@ -1684,7 +1722,7 @@ SOFTWARE.
 
 ### N016
 
-`motion@15.0.2` · `motion-dom@15.0.2` · `motion-utils@15.0.0`
+`motion@15.0.2` · `motion@15.0.3` · `motion-dom@15.0.2` · `motion-dom@15.0.3` · `motion-utils@15.0.0`
 
 ```text
 The MIT License (MIT)
@@ -2039,7 +2077,7 @@ limitations under the License.
 
 ### N023
 
-`adler2@2.0.1` · `anyhow@1.0.105` · `atomic-waker@1.1.2` · `camino@1.2.6` · `cargo-platform@0.3.3` · `cargo_metadata@0.23.1` · `ctor@1.0.14` · `displaydoc@0.2.7` · `dtoa@1.0.11` · `dyn-clone@1.0.20` · `erased-serde@0.4.11` · `fastrand@2.5.0` · `itoa@1.0.19` · `once_cell@1.21.4` · `pin-project-lite@0.2.19` · `proc-macro2@1.0.107` · `quote@1.0.47` · `rustc-hash@2.1.4` · `rustix@1.1.6` · `semver@1.0.28` · `serde-untagged@0.1.9` · `serde@1.0.230` · `serde_core@1.0.230` · `serde_derive@1.0.230` · `serde_derive_internals@0.29.1` · `serde_json@1.0.157` · `serde_repr@0.1.21` · `servo_arc@0.5.0` · `siphasher@1.0.5` · `syn@2.0.119` · `syn@3.0.10` · `thiserror-impl@2.0.21` · `thiserror@2.0.21` · `typeid@1.0.3` · `unicode-ident@1.0.27` · `winnow@1.0.5` · `zmij@1.0.23` · `rustc-literal-escaper@0.0.8`
+`adler2@2.0.1` · `anyhow@1.0.105` · `atomic-waker@1.1.2` · `camino@1.2.6` · `cargo-platform@0.3.3` · `cargo_metadata@0.23.1` · `ctor@1.0.14` · `ctor@1.0.15` · `displaydoc@0.2.7` · `dtoa@1.0.11` · `dyn-clone@1.0.20` · `erased-serde@0.4.11` · `erased-serde@0.4.12` · `fastrand@2.5.0` · `itoa@1.0.19` · `once_cell@1.21.4` · `pin-project-lite@0.2.19` · `proc-macro2@1.0.107` · `quote@1.0.47` · `rustc-hash@2.1.4` · `rustc-hash@2.1.5` · `rustix@1.1.6` · `semver@1.0.28` · `serde-untagged@0.1.9` · `serde@1.0.230` · `serde_core@1.0.230` · `serde_derive@1.0.230` · `serde_derive_internals@0.29.1` · `serde_json@1.0.157` · `serde_repr@0.1.21` · `servo_arc@0.5.0` · `siphasher@1.0.5` · `syn@2.0.119` · `syn@3.0.10` · `thiserror-impl@2.0.21` · `thiserror@2.0.21` · `typeid@1.0.3` · `unicode-ident@1.0.27` · `winnow@1.0.5` · `zmij@1.0.23` · `rustc-literal-escaper@0.0.8`
 
 ```text
 Permission is hereby granted, free of charge, to any
@@ -2138,7 +2176,7 @@ For more information, please refer to <http://unlicense.org/>
 
 ### N027
 
-`alloc-no-stdlib@3.0.0` · `alloc-stdlib@0.3.0` · `brotli-decompressor@6.4.2` · `brotli@9.1.5`
+`alloc-no-stdlib@3.0.0` · `alloc-stdlib@0.3.0` · `brotli-decompressor@6.4.2` · `brotli@9.1.5` · `brotli@9.1.6`
 
 ```text
 Copyright (c) 2016 Dropbox, Inc.
@@ -2361,7 +2399,7 @@ DEALINGS IN THE SOFTWARE.
 
 ### N034
 
-`block-buffer@0.12.2`
+`block-buffer@0.12.2` · `block-buffer@0.12.3`
 
 ```text
 Copyright (c) 2018-2025 The RustCrypto Project Developers
@@ -2448,7 +2486,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ### N037
 
-`brotli@9.1.5`
+`brotli@9.1.5` · `brotli@9.1.6`
 
 ```text
 Copyright (c) 2009, 2010, 2013-2016 by the Brotli Authors.
@@ -2715,7 +2753,7 @@ DEALINGS IN THE SOFTWARE.
 
 ### N040
 
-`cc@1.14.0` · `cfg-if@1.0.5` · `filetime@0.2.30` · `find-msvc-tools@0.1.18` · `socket2@0.6.7` · `cfg-if@1.0.4` · `rustc-demangle@0.1.28`
+`cc@1.14.0` · `cc@1.15.0` · `cfg-if@1.0.5` · `filetime@0.2.30` · `find-msvc-tools@0.1.18` · `socket2@0.6.7` · `cfg-if@1.0.4` · `rustc-demangle@0.1.28`
 
 ```text
 Copyright (c) 2014 Alex Crichton
@@ -3339,7 +3377,7 @@ copied, modified, or distributed except according to those terms.
 
 ### N048
 
-`crc32fast@1.5.6` · `ctor@1.0.14` · `dpi@0.1.2` · `foreign-types-macros@0.2.4` · `foreign-types-shared@0.3.1` · `foreign-types@0.5.0` · `json-patch@5.0.0` · `native-tls@0.2.18` · `tao@0.38.0`
+`crc32fast@1.5.6` · `ctor@1.0.14` · `ctor@1.0.15` · `dpi@0.1.2` · `foreign-types-macros@0.2.4` · `foreign-types-shared@0.3.1` · `foreign-types@0.5.0` · `json-patch@5.0.0` · `native-tls@0.2.18` · `tao@0.38.0`
 
 ```text
                                  Apache License
@@ -5167,7 +5205,7 @@ Permission is granted to anyone to use this software for any purpose, including 
 
 ### N062
 
-`dom_query@0.30.0`
+`dom_query@0.30.0` · `dom_query@0.30.1`
 
 ```text
 MIT License
@@ -7392,7 +7430,7 @@ THE SOFTWARE.
 
 ### N102
 
-`libc@0.2.191` · `libc@0.2.189`
+`libc@0.2.191` · `libc@0.2.192` · `libc@0.2.189`
 
 ```text
 Copyright (c) The Rust Project Developers
@@ -7631,7 +7669,7 @@ THE SOFTWARE.
 
 ### N109
 
-`muda@0.22.2` · `tray-icon@0.27.0`
+`muda@0.22.2` · `muda@0.22.3` · `tray-icon@0.27.0`
 
 ```text
 MIT License
@@ -7659,7 +7697,7 @@ SOFTWARE.
 
 ### N110
 
-`muda@0.22.2`
+`muda@0.22.2` · `muda@0.22.3`
 
 ```text
 SPDXVersion: SPDX-2.1
@@ -8208,7 +8246,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ### N117
 
-`plist@1.10.5`
+`plist@1.10.5` · `plist@1.11.0`
 
 ```text
 Copyright (c) 2015 Edward Barnard
@@ -10079,7 +10117,7 @@ DEALINGS IN THE SOFTWARE.
 
 ### N147
 
-`smallvec@1.16.6`
+`smallvec@1.16.6` · `smallvec@1.16.7`
 
 ```text
 Copyright (c) 2018 The Servo Project Developers
@@ -10699,7 +10737,7 @@ SOFTWARE.
 
 ### N164
 
-`tokio-native-tls@0.3.1` · `tracing-core@0.1.37` · `tracing@0.1.44`
+`tokio-native-tls@0.3.1` · `tracing-core@0.1.37` · `tracing@0.1.44` · `tracing@0.1.45`
 
 ```text
 Copyright (c) 2019 Tokio Contributors
@@ -10731,7 +10769,7 @@ DEALINGS IN THE SOFTWARE.
 
 ### N165
 
-`tokio-util@0.7.20` · `tokio@1.54.2`
+`tokio-util@0.7.20` · `tokio@1.54.2` · `tokio@1.55.0`
 
 ```text
 MIT License
@@ -12260,7 +12298,7 @@ SOFTWARE.
 
 ### N201
 
-`windows@0.62.2` · `windows-collections@0.3.2` · `windows-core@0.62.2` · `windows-future@0.3.2` · `windows-implement@0.60.2` · `windows-interface@0.59.3` · `windows-link@0.101.0` · `windows-link@0.2.1` · `windows-numerics@0.3.1` · `windows-result@0.4.1` · `windows-strings@0.5.1` · `windows-sys@0.101.0` · `windows-sys@0.61.2` · `windows-threading@0.2.1` · `windows-version@0.1.7`
+`windows@0.62.2` · `windows@0.101.0` · `windows-collections@0.3.2` · `windows-collections@0.101.0` · `windows-core@0.62.2` · `windows-core@0.101.0` · `windows-future@0.3.2` · `windows-future@0.101.0` · `windows-implement@0.60.2` · `windows-implement@0.101.0` · `windows-interface@0.59.3` · `windows-interface@0.101.0` · `windows-link@0.101.0` · `windows-link@0.2.1` · `windows-numerics@0.3.1` · `windows-numerics@0.101.0` · `windows-reference@0.101.0` · `windows-result@0.4.1` · `windows-result@0.101.0` · `windows-strings@0.5.1` · `windows-strings@0.101.0` · `windows-sys@0.101.0` · `windows-sys@0.61.2` · `windows-threading@0.2.1` · `windows-threading@0.101.0` · `windows-time@0.101.0` · `windows-version@0.1.7`
 
 ```text
 Apache License
@@ -12468,7 +12506,7 @@ Apache License
 
 ### N202
 
-`windows@0.62.2` · `windows-collections@0.3.2` · `windows-core@0.62.2` · `windows-future@0.3.2` · `windows-implement@0.60.2` · `windows-interface@0.59.3` · `windows-link@0.101.0` · `windows-link@0.2.1` · `windows-numerics@0.3.1` · `windows-result@0.4.1` · `windows-strings@0.5.1` · `windows-sys@0.101.0` · `windows-sys@0.61.2` · `windows-threading@0.2.1` · `windows-version@0.1.7`
+`windows@0.62.2` · `windows@0.101.0` · `windows-collections@0.3.2` · `windows-collections@0.101.0` · `windows-core@0.62.2` · `windows-core@0.101.0` · `windows-future@0.3.2` · `windows-future@0.101.0` · `windows-implement@0.60.2` · `windows-implement@0.101.0` · `windows-interface@0.59.3` · `windows-interface@0.101.0` · `windows-link@0.101.0` · `windows-link@0.2.1` · `windows-numerics@0.3.1` · `windows-numerics@0.101.0` · `windows-reference@0.101.0` · `windows-result@0.4.1` · `windows-result@0.101.0` · `windows-strings@0.5.1` · `windows-strings@0.101.0` · `windows-sys@0.101.0` · `windows-sys@0.61.2` · `windows-threading@0.2.1` · `windows-threading@0.101.0` · `windows-time@0.101.0` · `windows-version@0.1.7`
 
 ```text
 MIT License
@@ -12522,7 +12560,7 @@ THE SOFTWARE.
 
 ### N204
 
-`zlib-rs@0.6.9`
+`zlib-rs@0.6.9` · `zlib-rs@0.6.10`
 
 ```text
 (C) 2024 Trifecta Tech Foundation
@@ -13134,7 +13172,7 @@ SOFTWARE.
 
 ### N214
 
-Vite-Plus core 8.4.2000
+Vite-Plus core 8.4.2000、8.4.4001
 
 ```text
 MIT License
