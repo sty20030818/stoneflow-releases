@@ -6,7 +6,7 @@
 		<meta name="color-scheme" content="light dark" />
 		<meta name="referrer" content="no-referrer" />
 		<link rel="icon" href="assets/stoneflow.png" />
-		<title>StoneFlow · 桌面版下载</title>
+		<title>StoneFlow · 下载</title>
 		<style>
 			* {
 				box-sizing: border-box;
@@ -264,14 +264,14 @@
 				width: 33px;
 				height: 33px;
 			}
-			.item h3 small {
+			.item :is(h3, h4) small {
 				font-size: 13px;
 				letter-spacing: 0;
 				color: var(--desc);
 				font-weight: 450;
 				margin-left: 7px;
 			}
-			.item h3 {
+			.item :is(h3, h4) {
 				font-size: 18px;
 				line-height: 1.35;
 				margin: 0;
@@ -356,7 +356,66 @@
 			.downloads .note {
 				margin: 0 0 16px;
 			}
-			.item h3 small {
+			.download-heading {
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				flex-wrap: wrap;
+				gap: 12px;
+				margin-bottom: 18px;
+			}
+			.download-heading h2 {
+				margin: 0;
+			}
+			.channels {
+				display: flex;
+				padding: 3px;
+				border: 1px solid var(--line);
+				background: var(--tint);
+				border-radius: 12px;
+			}
+			.channels a {
+				justify-content: center;
+				min-height: 36px;
+				min-width: 76px;
+				border-radius: 9px;
+				font-size: 14px;
+				font-weight: 550;
+				scroll-margin-top: 3rem;
+			}
+			body:has(#beta:target) .stable,
+			body:not(:has(#beta:target)) .beta {
+				display: none;
+			}
+			body:has(#beta:target) #beta,
+			body:not(:has(#beta:target)) #stable {
+				background: var(--paper);
+				color: var(--accent);
+				box-shadow: 0 1px 4px #15183c20;
+			}
+			.downloads .product {
+				margin: 28px 0 14px;
+				font-size: 20px;
+				letter-spacing: -0.025em;
+			}
+			.item + .product {
+				margin-top: 40px;
+			}
+			.product + .note {
+				margin-top: -6px;
+			}
+			@media (prefers-reduced-motion: no-preference) {
+				html {
+					scroll-behavior: smooth;
+				}
+			}
+			.downloads .note a {
+				color: var(--accent);
+				display: inline;
+				text-decoration: underline;
+				text-underline-offset: 3px;
+			}
+			.item :is(h3, h4) small {
 				display: inline-block;
 			}
 			.item p a {
@@ -457,7 +516,7 @@
 				.platform {
 					gap: 12px;
 				}
-				.item h3 {
+				.item :is(h3, h4) {
 					font-size: 16px;
 				}
 				.platform > svg {
@@ -497,7 +556,7 @@
 				.item .btn svg {
 					display: none;
 				}
-				.item h3 small {
+				.item :is(h3, h4) small {
 					font-size: 12px;
 					margin-left: 4px;
 				}
@@ -521,6 +580,10 @@
 			@media (forced-colors: active) {
 				.btn {
 					border: 1px solid ButtonText;
+				}
+				body:has(#beta:target) #beta,
+				body:not(:has(#beta:target)) #stable {
+					border: 2px solid Highlight;
 				}
 			}
 		</style>
@@ -571,9 +634,12 @@
 				<h1>项目和任务，<em>一目了然。</em></h1>
 				<p class="lead">用 StoneFlow 整理项目、安排任务，<span>专注今天要做的事。</span></p>
 				<!-- stoneflow:actions:start -->
-<div class="actions"><a class="btn prime" href="#platform"><svg aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#download"/></svg>选择下载平台</a></div>
-	<div class="meta">正式版 0.1.1 <small>·</small> Mac 和 Windows <a href="#platform">平台列表 <svg aria-hidden="true" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#down"/></svg></a></div>
-	<p class="note">StoneFlow 目前仅供维护者本人使用，暂不开放注册。</p>
+<div class="stable"><div class="actions"><a class="btn prime" href="#stable"><svg aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#download"/></svg>选择下载平台</a></div>
+	<div class="meta">正式版 0.1.1 <small>·</small> Mac 和 Windows <a href="#stable">平台列表 <svg aria-hidden="true" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#down"/></svg></a></div>
+	<p class="note">StoneFlow 目前仅供维护者本人使用，暂不开放注册。</p></div>
+<div class="beta"><div class="actions"><a class="btn prime" href="#beta"><svg aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#download"/></svg>查看 Beta 版</a></div>
+	<div class="meta">Beta 0.1.2-beta.4 <small>·</small> Mac 和 Windows <a href="#beta">平台列表 <svg aria-hidden="true" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#down"/></svg></a></div>
+	<p class="note">StoneFlow 目前仅供维护者本人使用，暂不开放注册。</p></div>
 <!-- stoneflow:actions:end -->
 				<figure>
 					<picture>
@@ -590,22 +656,29 @@
 			</section>
 			<section class="downloads" id="platform">
 				<!-- stoneflow:platforms:start -->
-<h2>下载 StoneFlow</h2><p class="note">Beta 版可提前体验新功能，可能不稳定。</p><div class="item"><div class="platform"><svg aria-hidden="true" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#apple"/></svg>
-		<div><h3>Mac 正式版<small>0.1.1</small></h3>
+<div class="download-heading"><h2>下载</h2><div class="channels" role="navigation" aria-label="下载版本"><a id="stable" href="#stable">正式版</a><a id="beta" href="#beta">Beta</a></div></div><div class="stable"><h3 class="product">StoneFlow 桌面版</h3><div class="item"><div class="platform"><svg aria-hidden="true" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#apple"/></svg>
+		<div><h4>Mac 正式版<small>0.1.1</small></h4>
 		<p>Apple 芯片 · macOS 14+ <a href="changelog.html#v0.1.1" aria-label="查看 0.1.1 更新说明">更新说明</a></p></div></div>
 		<a class="btn secondary" aria-label="下载 Mac 正式版 0.1.1 DMG" href="https://github.com/sty20030818/stoneflow-releases/releases/download/v0.1.1/StoneFlow_0.1.1_aarch64.dmg"><svg aria-hidden="true" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#download"/></svg>下载 DMG</a></div>
 <div class="item"><div class="platform"><svg aria-hidden="true" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#win"/></svg>
-		<div><h3>Windows 正式版<small>0.1.1</small></h3>
+		<div><h4>Windows 正式版<small>0.1.1</small></h4>
 		<p>Windows 11 x64 · WebView2 <a href="changelog.html#v0.1.1" aria-label="查看 0.1.1 更新说明">更新说明</a></p></div></div>
-		<a class="btn secondary" aria-label="下载 Windows 正式版 0.1.1 EXE" href="https://github.com/sty20030818/stoneflow-releases/releases/download/v0.1.1/StoneFlow_0.1.1_x64-setup.exe"><svg aria-hidden="true" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#download"/></svg>下载 EXE</a></div>
-<div class="item"><div class="platform"><svg aria-hidden="true" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#apple"/></svg>
-		<div><h3>Mac Beta<small>0.1.2-beta.4</small></h3>
+		<a class="btn secondary" aria-label="下载 Windows 正式版 0.1.1 EXE" href="https://github.com/sty20030818/stoneflow-releases/releases/download/v0.1.1/StoneFlow_0.1.1_x64-setup.exe"><svg aria-hidden="true" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#download"/></svg>下载 EXE</a></div><h3 class="product">StoneFlow CLI</h3><p class="note">暂无正式版。<a href="#beta">查看 Beta 版</a></p></div>
+<div class="beta"><p class="note">Beta 版可提前体验新功能，可能不稳定。</p><h3 class="product">StoneFlow 桌面版</h3><div class="item"><div class="platform"><svg aria-hidden="true" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#apple"/></svg>
+		<div><h4>Mac Beta<small>0.1.2-beta.4</small></h4>
 		<p>Apple 芯片 · macOS 14+ <a href="changelog.html#v0.1.2-beta.4" aria-label="查看 0.1.2-beta.4 更新说明">更新说明</a></p></div></div>
 		<a class="btn secondary" aria-label="下载 Mac Beta 0.1.2-beta.4 DMG" href="https://github.com/sty20030818/stoneflow-releases/releases/download/v0.1.2-beta.4/StoneFlow_0.1.2-beta.4_aarch64.dmg"><svg aria-hidden="true" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#download"/></svg>下载 DMG</a></div>
 <div class="item"><div class="platform"><svg aria-hidden="true" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#win"/></svg>
-		<div><h3>Windows Beta<small>0.1.2-beta.4</small></h3>
+		<div><h4>Windows Beta<small>0.1.2-beta.4</small></h4>
 		<p>Windows 11 x64 · WebView2 <a href="changelog.html#v0.1.2-beta.4" aria-label="查看 0.1.2-beta.4 更新说明">更新说明</a></p></div></div>
-		<a class="btn secondary" aria-label="下载 Windows Beta 0.1.2-beta.4 EXE" href="https://github.com/sty20030818/stoneflow-releases/releases/download/v0.1.2-beta.4/StoneFlow_0.1.2-beta.4_x64-setup.exe"><svg aria-hidden="true" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#download"/></svg>下载 EXE</a></div>
+		<a class="btn secondary" aria-label="下载 Windows Beta 0.1.2-beta.4 EXE" href="https://github.com/sty20030818/stoneflow-releases/releases/download/v0.1.2-beta.4/StoneFlow_0.1.2-beta.4_x64-setup.exe"><svg aria-hidden="true" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#download"/></svg>下载 EXE</a></div><h3 class="product">StoneFlow CLI</h3><p class="note">解压安装前，请先<a href="https://github.com/sty20030818/stoneflow-releases/blob/main/VERIFY.md#stoneflow-cli">核对 ZIP 签名</a>。</p><div class="item"><div class="platform"><svg aria-hidden="true" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#apple"/></svg>
+		<div><h4>Mac Beta<small>0.1.0-beta.1</small></h4>
+		<p>Apple 芯片 <a href="changelog.html#cli-v0.1.0-beta.1" aria-label="查看 CLI 0.1.0-beta.1 更新说明">更新说明</a></p></div></div>
+		<a class="btn secondary" aria-label="下载 CLI Mac Beta 0.1.0-beta.1 ZIP" href="https://github.com/sty20030818/stoneflow-releases/releases/download/cli-v0.1.0-beta.1/stoneflow-cli_0.1.0-beta.1_darwin-arm64.zip"><svg aria-hidden="true" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#download"/></svg>下载 ZIP</a></div>
+<div class="item"><div class="platform"><svg aria-hidden="true" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#win"/></svg>
+		<div><h4>Windows Beta<small>0.1.0-beta.1</small></h4>
+		<p>x64 <a href="changelog.html#cli-v0.1.0-beta.1" aria-label="查看 CLI 0.1.0-beta.1 更新说明">更新说明</a></p></div></div>
+		<a class="btn secondary" aria-label="下载 CLI Windows Beta 0.1.0-beta.1 ZIP" href="https://github.com/sty20030818/stoneflow-releases/releases/download/cli-v0.1.0-beta.1/stoneflow-cli_0.1.0-beta.1_win32-x64.zip"><svg aria-hidden="true" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#download"/></svg>下载 ZIP</a></div></div>
 <!-- stoneflow:platforms:end -->
 				<details id="help">
 					<summary>如何在 Mac 上安装？ <svg aria-hidden="true" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><use href="#down"/></svg></summary>
@@ -622,7 +695,7 @@
 					<p>在「关于与更新」中点「检查更新」。要接收 Beta，请在本机选择 Beta 渠道。</p>
 				</details>
 			</section>
-		<section aria-label="StoneFlow CLI"><h2>StoneFlow CLI</h2><p>暂无正式版</p><p>Beta 0.1.0-beta.1 · <a href="https://github.com/sty20030818/stoneflow-releases/releases/download/cli-v0.1.0-beta.1/stoneflow-cli_0.1.0-beta.1_darwin-arm64.zip">Mac (Apple 芯片)</a> · <a href="https://github.com/sty20030818/stoneflow-releases/releases/download/cli-v0.1.0-beta.1/stoneflow-cli_0.1.0-beta.1_win32-x64.zip">Windows x64</a></p><p><a href="https://github.com/sty20030818/stoneflow-releases/blob/main/VERIFY.md#stoneflow-cli">先按 CLI 验签说明核对本平台的 ZIP，再解压安装。</a></p></section></main>
+		</main>
 		<footer>
 			<div>© StoneFlow</div>
 			<div class="footlinks">
