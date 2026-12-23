@@ -42,3 +42,11 @@ StoneFlow 目前仅供维护者本人使用，暂不开放注册。
 请在 [Issues](https://github.com/sty20030818/stoneflow-releases/issues) 提供系统版本、应用版本和出错步骤。反馈内容公开可见，请勿附上账号、令牌、个人资料或完整日志。
 
 [第三方声明](THIRD-PARTY-NOTICES.md)
+
+## StoneFlow CLI
+
+暂无正式版
+
+Beta 0.1.0-beta.1 · [Mac (Apple 芯片)](https://github.com/sty20030818/stoneflow-releases/releases/download/cli-v0.1.0-beta.1/stoneflow-cli_0.1.0-beta.1_darwin-arm64.zip) · [Windows x64](https://github.com/sty20030818/stoneflow-releases/releases/download/cli-v0.1.0-beta.1/stoneflow-cli_0.1.0-beta.1_win32-x64.zip)
+
+[先按 CLI 验签说明核对本平台的 ZIP，再解压安装。](https://github.com/sty20030818/stoneflow-releases/blob/main/VERIFY.md#stoneflow-cli)
