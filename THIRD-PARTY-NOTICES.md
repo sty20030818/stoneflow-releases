@@ -1,6 +1,6 @@
 # StoneFlow 桌面版第三方声明
 
-适用于 StoneFlow 0.1.1、0.1.2-beta.1、0.1.2-beta.2 桌面版，支持 macOS（Apple 芯片）和 Windows 11 x64。
+适用于 StoneFlow 0.1.1、0.1.2-beta.1、0.1.2-beta.2、0.1.2-beta.3 桌面版，支持 macOS（Apple 芯片）和 Windows 11 x64。
 
 感谢各项目的作者与贡献者。下列版权和许可适用于相应的第三方组件，不授予 StoneFlow 产品源码的使用许可。
 
